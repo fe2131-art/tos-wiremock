@@ -1,0 +1,60 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official WireMock image (wiremock/wiremock on
+    # Docker Hub), version-pinned to 3.13.2 for amd64
+    # and arm64 (verified from the registry index),
+    # not latest. An HTTP API mock server for testing
+    # and development in one container: stub mappings
+    # are served as mock HTTP responses and managed
+    # through the /__admin API. No external database
+    # is needed; mock definitions live in
+    # /home/wiremock (mappings/ and __files/).
+    image: wiremock/wiremock:3.13.2
+    container_name: __APP_ID__
+    restart: unless-stopped
+    volumes:
+      # The TOS data folder is WireMock's root
+      # directory: mappings/ holds stub definition
+      # JSON files loaded at startup and __files/
+      # holds response body files. An empty folder is
+      # safe: first start creates both directories
+      # (verified live). Stubs created through the
+      # admin API are in memory until saved with
+      # POST /__admin/mappings/save, which writes them
+      # into mappings/ (verified live).
+      - /Volume1/DockerAppData/__APP_ID__/data:/home/wiremock
+    # Mock/admin HTTP port only (8080 inside the
+    # container). The image also exposes 8443, but
+    # HTTPS is not enabled and that port is not
+    # published here.
+    ports:
+      - "18186:8080"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # WireMock has NO authentication: anyone who can
+    # reach this port can read, create, change, save
+    # and reset mock definitions through the admin
+    # API, and it serves plain HTTP. Use it only on a
+    # trusted LAN and never expose it to the internet
+    # (see the .lang). No credential is packaged
+    # because the upstream server has none to set.
+    healthcheck:
+      # The image ships its own healthcheck (curl
+      # against /__admin/health); the compose repeats
+      # it with proxy variables unset first so the
+      # probe always goes directly to loopback even if
+      # the host environment defines a proxy. Verified
+      # live: exit 0 against the running server,
+      # exit 1 against a wrong port.
+      test: ["CMD-SHELL", "unset http_proxy https_proxy HTTP_PROXY HTTPS_PROXY; curl -f http://127.0.0.1:8080/__admin/health || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+x-app-meta:
+  web:
+    port: 18186
+    protocol: http

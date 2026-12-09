@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the WireMock TOS 7 Docker application.
+# File name MUST be: wiremock.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "WireMock"
+auth = "__PUBLISHER__"
+descript = "WireMock 是运行在您的 TerraMaster NAS 上的 HTTP API 模拟服务器，用于测试和开发，全部在单个容器内。基于官方 wiremock/wiremock Docker Hub 容器镜像打包（Apache-2.0）。模拟定义（mappings 和 __files）保存在应用数据文件夹中，无需外部数据库。它没有任何身份验证：任何能访问它的人都可以通过管理 API 读取、创建、修改和重置模拟定义。它使用明文 HTTP，请仅在可信局域网中使用，切勿暴露到互联网。通过管理 API 创建的模拟只有在保存（POST /__admin/mappings/save）或以文件形式放入 mappings 后才会在重启后保留。首次下载约 127 MB。"
+
+[zh-hk]
+name = "WireMock"
+auth = "__PUBLISHER__"
+descript = "WireMock 是運行在您的 TerraMaster NAS 上的 HTTP API 模擬伺服器，用於測試和開發，全部在單個容器內。基於官方 wiremock/wiremock Docker Hub 容器映像打包（Apache-2.0）。模擬定義（mappings 和 __files）保存在應用程式資料夾中，無需外部資料庫。它沒有任何身分驗證：任何能存取它的人都可以透過管理 API 讀取、建立、修改和重置模擬定義。它使用明文 HTTP，請僅在可信區域網路中使用，切勿暴露到網際網路。透過管理 API 建立的模擬只有在儲存（POST /__admin/mappings/save）或以檔案形式放入 mappings 後才會在重啟後保留。首次下載約 127 MB。"
+
+[en-us]
+name = "WireMock"
+auth = "__PUBLISHER__"
+descript = "WireMock is an HTTP API mock server for testing and development, in a single container on your TerraMaster NAS. Packaged from the official wiremock/wiremock Docker Hub container image (Apache-2.0). Mock definitions (mappings and __files) are stored in the app data folder; no external database is needed. It has no authentication: anyone who can reach it can read, create, change and reset mock definitions through the admin API. It serves plain HTTP, so use it only on a trusted LAN and never expose it to the internet. Stubs created through the admin API persist across restarts only after saving them (POST /__admin/mappings/save) or as files in mappings. First download about 127 MB."
+
+[ko-kr]
+name = "WireMock"
+auth = "__PUBLISHER__"
+descript = "WireMock은 TerraMaster NAS의 단일 컨테이너에서 실행되는 테스트 및 개발용 HTTP API 모의 서버입니다. 공식 wiremock/wiremock Docker Hub 컨테이너 이미지(Apache-2.0)를 기반으로 패키징되었습니다. 모의 정의(mappings 및 __files)는 앱 데이터 폴더에 저장되며 외부 데이터베이스가 필요 없습니다. 인증이 전혀 없습니다: 접근할 수 있는 누구나 관리 API를 통해 모의 정의를 읽고, 만들고, 변경하고, 초기화할 수 있습니다. 평문 HTTP를 사용하므로 신뢰할 수 있는 LAN에서만 사용하고 인터넷에 노출하지 마세요. 관리 API로 만든 스텁은 저장(POST /__admin/mappings/save)하거나 mappings에 파일로 넣은 경우에만 재시작 후에도 유지됩니다. 첫 다운로드 약 127 MB."
+
+[ja-jp]
+name = "WireMock"
+auth = "__PUBLISHER__"
+descript = "WireMock は、TerraMaster NAS 上の単一コンテナで動作する、テストと開発のための HTTP API モックサーバです。公式 wiremock/wiremock Docker Hub コンテナイメージ（Apache-2.0）からパッケージングされています。モック定義（mappings と __files）はアプリのデータフォルダに保存され、外部データベースは不要です。認証は一切ありません。到達できる人なら誰でも、管理 API を通じてモック定義の読み取り・作成・変更・リセットができます。平文 HTTP のため、信頼できる LAN でのみ使用し、インターネットには決して公開しないでください。管理 API で作成したスタブは、保存（POST /__admin/mappings/save）するか mappings にファイルとして置いた場合にのみ再起動後も残ります。初回ダウンロードは約 127 MB です。"
+
+[de-de]
+name = "WireMock"
+auth = "__PUBLISHER__"
+descript = "WireMock ist ein HTTP-API-Mock-Server für Tests und Entwicklung, in einem einzigen Container auf Ihrem TerraMaster NAS. Paketiert aus dem offiziellen wiremock/wiremock Docker-Hub-Container-Image (Apache-2.0). Mock-Definitionen (mappings und __files) werden im App-Datenordner gespeichert; keine externe Datenbank nötig. Es gibt keine Authentifizierung: Jeder, der den Server erreicht, kann Mock-Definitionen über die Admin-API lesen, erstellen, ändern und zurücksetzen. Er nutzt unverschlüsseltes HTTP, verwenden Sie ihn daher nur in einem vertrauenswürdigen LAN und stellen Sie ihn niemals ins Internet. Über die Admin-API erstellte Stubs bleiben nach einem Neustart nur erhalten, wenn sie gespeichert werden (POST /__admin/mappings/save) oder als Dateien in mappings liegen. Erster Download ca. 127 MB."
+
+[fr-fr]
+name = "WireMock"
+auth = "__PUBLISHER__"
+descript = "WireMock est un serveur de simulation d'API HTTP pour les tests et le développement, dans un seul conteneur sur votre NAS TerraMaster. Empaqueté à partir de l'image de conteneur officielle wiremock/wiremock de Docker Hub (Apache-2.0). Les définitions de simulation (mappings et __files) sont stockées dans le dossier de données de l'application ; aucune base de données externe n'est requise. Il n'y a aucune authentification : toute personne pouvant l'atteindre peut lire, créer, modifier et réinitialiser les définitions via l'API d'administration. Il utilise HTTP en clair, utilisez-le donc uniquement sur un réseau local de confiance et ne l'exposez jamais à Internet. Les stubs créés via l'API d'administration ne persistent après un redémarrage que s'ils sont enregistrés (POST /__admin/mappings/save) ou placés comme fichiers dans mappings. Premier téléchargement d'environ 127 Mo."
+
+[it-it]
+name = "WireMock"
+auth = "__PUBLISHER__"
+descript = "WireMock è un server mock per API HTTP per test e sviluppo, in un singolo container sul tuo NAS TerraMaster. Pacchettizzato dall'immagine container ufficiale wiremock/wiremock di Docker Hub (Apache-2.0). Le definizioni mock (mappings e __files) sono salvate nella cartella dati dell'app; non serve alcun database esterno. Non ha alcuna autenticazione: chiunque possa raggiungerlo può leggere, creare, modificare e reimpostare le definizioni mock tramite l'API di amministrazione. Usa HTTP in chiaro, quindi usalo solo su una LAN fidata e non esporlo mai a Internet. Gli stub creati tramite l'API di amministrazione restano dopo un riavvio solo se salvati (POST /__admin/mappings/save) o come file in mappings. Primo download circa 127 MB."
+
+[es-es]
+name = "WireMock"
+auth = "__PUBLISHER__"
+descript = "WireMock es un servidor de simulación de API HTTP para pruebas y desarrollo, en un único contenedor en su NAS TerraMaster. Empaquetado desde la imagen de contenedor oficial wiremock/wiremock de Docker Hub (Apache-2.0). Las definiciones de simulación (mappings y __files) se guardan en la carpeta de datos de la aplicación; no se necesita ninguna base de datos externa. No tiene autenticación: cualquiera que pueda acceder puede leer, crear, cambiar y restablecer las definiciones mediante la API de administración. Usa HTTP sin cifrar, así que úselo solo en una LAN de confianza y nunca lo exponga a Internet. Los stubs creados mediante la API de administración solo persisten tras un reinicio si se guardan (POST /__admin/mappings/save) o como archivos en mappings. Primera descarga de unos 127 MB."
+
+[hu-hu]
+name = "WireMock"
+auth = "__PUBLISHER__"
+descript = "A WireMock egy HTTP API mock szerver teszteléshez és fejlesztéshez, egyetlen konténerben a TerraMaster NAS-on. A hivatalos wiremock/wiremock Docker Hub konténerképből csomagolva (Apache-2.0). A mock definíciók (mappings és __files) az alkalmazás adatkönyvtárában tárolódnak; nincs szükség külső adatbázisra. Nincs hitelesítés: bárki, aki eléri, az admin API-n keresztül olvashatja, létrehozhatja, módosíthatja és visszaállíthatja a mock definíciókat. Titkosítatlan HTTP-t használ, ezért csak megbízható LAN-on használja, és soha ne tegye ki az internetre. Az admin API-n keresztül létrehozott stubok újraindítás után csak akkor maradnak meg, ha elmenti őket (POST /__admin/mappings/save), vagy fájlként a mappings mappában vannak. Első letöltés kb. 127 MB."
+
+[pl-pl]
+name = "WireMock"
+auth = "__PUBLISHER__"
+descript = "WireMock to serwer mockujący API HTTP do testów i rozwoju, w jednym kontenerze na Twoim NAS TerraMaster. Spakowany z oficjalnego obrazu kontenera wiremock/wiremock z Docker Hub (Apache-2.0). Definicje mocków (mappings i __files) są przechowywane w folderze danych aplikacji; nie jest potrzebna zewnętrzna baza danych. Nie ma żadnego uwierzytelniania: każdy, kto może się do niego dostać, może odczytywać, tworzyć, zmieniać i resetować definicje mocków przez API administracyjne. Używa niezaszyfrowanego HTTP, więc używaj go tylko w zaufanej sieci LAN i nigdy nie wystawiaj do internetu. Stuby utworzone przez API administracyjne przetrwają restart tylko po zapisaniu (POST /__admin/mappings/save) lub jako pliki w mappings. Pierwsze pobranie ok. 127 MB."
+
+[tr-tr]
+name = "WireMock"
+auth = "__PUBLISHER__"
+descript = "WireMock, TerraMaster NAS'ınızda tek bir kapsayıcıda çalışan, test ve geliştirme için bir HTTP API mock sunucusudur. Resmi wiremock/wiremock Docker Hub kapsayıcı görüntüsünden paketlenmiştir (Apache-2.0). Mock tanımları (mappings ve __files) uygulama veri klasöründe saklanır; harici veritabanı gerekmez. Kimlik doğrulaması yoktur: ona ulaşabilen herkes, yönetim API'si üzerinden mock tanımlarını okuyabilir, oluşturabilir, değiştirebilir ve sıfırlayabilir. Düz HTTP kullanır, bu yüzden yalnızca güvenilir bir LAN'da kullanın ve asla internete açmayın. Yönetim API'si üzerinden oluşturulan stub'lar, yeniden başlatma sonrasında yalnızca kaydedilirlerse (POST /__admin/mappings/save) veya mappings içinde dosya olarak bulunurlarsa kalıcı olur. İlk indirme yaklaşık 127 MB."
+
+[ru-ru]
+name = "WireMock"
+auth = "__PUBLISHER__"
+descript = "WireMock — это сервер имитации HTTP API для тестирования и разработки, в одном контейнере на вашем NAS TerraMaster. Упакован из официального контейнерного образа wiremock/wiremock с Docker Hub (Apache-2.0). Определения имитаций (mappings и __files) хранятся в папке данных приложения; внешняя база данных не нужна. Аутентификации нет: любой, кто может до него добраться, может читать, создавать, изменять и сбрасывать определения имитаций через API администрирования. Он использует незашифрованный HTTP, поэтому используйте его только в доверенной локальной сети и никогда не открывайте в интернет. Заглушки, созданные через API администрирования, сохраняются после перезапуска, только если их сохранить (POST /__admin/mappings/save) или разместить как файлы в mappings. Первая загрузка около 127 МБ."
+
+[pt-pt]
+name = "WireMock"
+auth = "__PUBLISHER__"
+descript = "O WireMock é um servidor de simulação de API HTTP para testes e desenvolvimento, num único contentor no seu NAS TerraMaster. Empacotado a partir da imagem de contentor oficial wiremock/wiremock do Docker Hub (Apache-2.0). As definições de simulação (mappings e __files) são guardadas na pasta de dados da aplicação; não é necessária nenhuma base de dados externa. Não tem autenticação: qualquer pessoa que o consiga alcançar pode ler, criar, alterar e repor as definições através da API de administração. Utiliza HTTP simples, por isso utilize-o apenas numa LAN de confiança e nunca o exponha à Internet. Os stubs criados através da API de administração só persistem após um reinício se forem guardados (POST /__admin/mappings/save) ou como ficheiros em mappings. Primeira transferência de cerca de 127 MB."
+
+[cs-cz]
+name = "WireMock"
+auth = "__PUBLISHER__"
+descript = "WireMock je server pro mockování HTTP API pro testování a vývoj, v jednom kontejneru na vašem NAS TerraMaster. Zabaleno z oficiálního kontejnerového obrazu wiremock/wiremock z Docker Hub (Apache-2.0). Definice mocků (mappings a __files) jsou uloženy ve složce dat aplikace; není potřeba žádná externí databáze. Nemá žádné ověřování: kdokoli, kdo se k němu dostane, může přes administrátorské API číst, vytvářet, měnit a resetovat definice mocků. Používá nešifrované HTTP, proto jej používejte pouze v důvěryhodné LAN a nikdy jej nevystavujte internetu. Stuby vytvořené přes administrátorské API přetrvají restart pouze po uložení (POST /__admin/mappings/save) nebo jako soubory v mappings. První stažení asi 127 MB."
+
+[da-dk]
+name = "WireMock"
+auth = "__PUBLISHER__"
+descript = "WireMock er en HTTP API-mockserver til test og udvikling, i en enkelt container på din TerraMaster NAS. Pakket fra det officielle wiremock/wiremock Docker Hub-containerimage (Apache-2.0). Mock-definitioner (mappings og __files) gemmes i appens datamappe; der er ikke brug for en ekstern database. Der er ingen godkendelse: enhver, der kan nå den, kan læse, oprette, ændre og nulstille mock-definitioner via admin-API'et. Den bruger ukrypteret HTTP, så brug den kun på et betroet LAN, og udsæt den aldrig for internettet. Stubs oprettet via admin-API'et overlever kun en genstart, hvis de gemmes (POST /__admin/mappings/save) eller ligger som filer i mappings. Første download ca. 127 MB."
+
+[nl-nl]
+name = "WireMock"
+auth = "__PUBLISHER__"
+descript = "WireMock is een HTTP API-mockserver voor testen en ontwikkeling, in één container op uw TerraMaster NAS. Verpakt vanuit de officiële wiremock/wiremock Docker Hub-containerimage (Apache-2.0). Mock-definities (mappings en __files) worden opgeslagen in de gegevensmap van de app; er is geen externe database nodig. Er is geen authenticatie: iedereen die de server kan bereiken, kan mock-definities lezen, aanmaken, wijzigen en resetten via de beheer-API. Het gebruikt onversleuteld HTTP, gebruik het dus alleen op een vertrouwd LAN en stel het nooit bloot aan internet. Stubs die via de beheer-API zijn gemaakt, blijven na een herstart alleen bestaan als ze worden opgeslagen (POST /__admin/mappings/save) of als bestanden in mappings staan. Eerste download ongeveer 127 MB."
+
+[nb-no]
+name = "WireMock"
+auth = "__PUBLISHER__"
+descript = "WireMock er en HTTP API-mockserver for testing og utvikling, i én container på din TerraMaster NAS. Pakket fra det offisielle wiremock/wiremock Docker Hub-containerbildet (Apache-2.0). Mock-definisjoner (mappings og __files) lagres i appens datamappe; ingen ekstern database er nødvendig. Det har ingen autentisering: alle som kan nå den, kan lese, opprette, endre og tilbakestille mock-definisjoner via admin-API-et. Den bruker ukryptert HTTP, så bruk den bare på et pålitelig LAN og aldri eksponer den mot internett. Stubs opprettet via admin-API-et overlever en omstart bare hvis de lagres (POST /__admin/mappings/save) eller ligger som filer i mappings. Første nedlasting ca. 127 MB."
+
+[sv-se]
+name = "WireMock"
+auth = "__PUBLISHER__"
+descript = "WireMock är en HTTP API-mockserver för testning och utveckling, i en enda container på din TerraMaster NAS. Paketerad från den officiella wiremock/wiremock Docker Hub-containeravbilden (Apache-2.0). Mock-definitioner (mappings och __files) lagras i appens datamapp; ingen extern databas behövs. Den har ingen autentisering: alla som kan nå den kan läsa, skapa, ändra och återställa mock-definitioner via admin-API:et. Den använder okrypterad HTTP, så använd den bara på ett pålitligt LAN och exponera den aldrig mot internet. Stubs som skapats via admin-API:et finns kvar efter en omstart endast om de sparas (POST /__admin/mappings/save) eller ligger som filer i mappings. Första nedladdning ca 127 MB."
+
+[el-gr]
+name = "WireMock"
+auth = "__PUBLISHER__"
+descript = "Το WireMock είναι ένας διακομιστής προσομοίωσης HTTP API για δοκιμές και ανάπτυξη, σε ένα μόνο κοντέινερ στο TerraMaster NAS σας. Συσκευασμένο από την επίσημη εικόνα κοντέινερ wiremock/wiremock του Docker Hub (Apache-2.0). Οι ορισμοί προσομοίωσης (mappings και __files) αποθηκεύονται στον φάκελο δεδομένων της εφαρμογής· δεν απαιτείται εξωτερική βάση δεδομένων. Δεν έχει έλεγχο ταυτότητας: όποιος μπορεί να το φτάσει μπορεί να διαβάσει, να δημιουργήσει, να αλλάξει και να επαναφέρει ορισμούς προσομοίωσης μέσω του API διαχείρισης. Χρησιμοποιεί απλό HTTP, οπότε χρησιμοποιήστε το μόνο σε αξιόπιστο LAN και μην το εκθέτετε ποτέ στο διαδίκτυο. Τα stubs που δημιουργούνται μέσω του API διαχείρισης διατηρούνται μετά από επανεκκίνηση μόνο αν αποθηκευτούν (POST /__admin/mappings/save) ή ως αρχεία στο mappings. Πρώτη λήψη περίπου 127 MB."
+
+[ro-ro]
+name = "WireMock"
+auth = "__PUBLISHER__"
+descript = "WireMock este un server de simulare API HTTP pentru testare și dezvoltare, într-un singur container pe NAS-ul dvs. TerraMaster. Ambalat din imaginea oficială de container wiremock/wiremock de pe Docker Hub (Apache-2.0). Definițiile de simulare (mappings și __files) sunt stocate în folderul de date al aplicației; nu este necesară o bază de date externă. Nu are autentificare: oricine îl poate accesa poate citi, crea, modifica și reseta definițiile de simulare prin API-ul de administrare. Folosește HTTP simplu, așa că folosiți-l doar într-un LAN de încredere și nu îl expuneți niciodată la internet. Stub-urile create prin API-ul de administrare persistă după o repornire numai dacă sunt salvate (POST /__admin/mappings/save) sau ca fișiere în mappings. Prima descărcare de aproximativ 127 MB."
+
+[th-th]
+name = "WireMock"
+auth = "__PUBLISHER__"
+descript = "WireMock คือเซิร์ฟเวอร์จำลอง HTTP API สำหรับการทดสอบและการพัฒนา ในคอนเทนเนอร์เดียวบน TerraMaster NAS ของคุณ แพ็กเกจจากอิมเมจคอนเทนเนอร์อย่างเป็นทางการ wiremock/wiremock บน Docker Hub (Apache-2.0) นิยามการจำลอง (mappings และ __files) จะถูกเก็บไว้ในโฟลเดอร์ข้อมูลของแอป ไม่จำเป็นต้องใช้ฐานข้อมูลภายนอก ไม่มีการยืนยันตัวตน: ทุกคนที่เข้าถึงได้สามารถอ่าน สร้าง เปลี่ยนแปลง และรีเซ็ตนิยามการจำลองผ่าน API ผู้ดูแลระบบได้ ใช้ HTTP แบบไม่เข้ารหัส จึงใช้เฉพาะใน LAN ที่เชื่อถือได้เท่านั้น และอย่าเปิดเผยสู่อินเทอร์เน็ตเด็ดขาด สตับที่สร้างผ่าน API ผู้ดูแลระบบจะคงอยู่หลังการรีสตาร์ทเฉพาะเมื่อบันทึกไว้ (POST /__admin/mappings/save) หรือเป็นไฟล์ใน mappings เท่านั้น ดาวน์โหลดครั้งแรกประมาณ 127 MB"
+
+[vi-vn]
+name = "WireMock"
+auth = "__PUBLISHER__"
+descript = "WireMock là máy chủ giả lập API HTTP cho kiểm thử và phát triển, trong một container duy nhất trên NAS TerraMaster của bạn. Được đóng gói từ hình ảnh container chính thức wiremock/wiremock trên Docker Hub (Apache-2.0). Các định nghĩa giả lập (mappings và __files) được lưu trong thư mục dữ liệu của ứng dụng; không cần cơ sở dữ liệu bên ngoài. Nó không có xác thực: bất kỳ ai truy cập được đều có thể đọc, tạo, thay đổi và đặt lại các định nghĩa giả lập qua API quản trị. Nó dùng HTTP thuần, vì vậy chỉ sử dụng trong LAN đáng tin cậy và không bao giờ phơi bày ra internet. Các stub được tạo qua API quản trị chỉ tồn tại sau khi khởi động lại nếu được lưu (POST /__admin/mappings/save) hoặc dưới dạng tệp trong mappings. Lần tải đầu tiên khoảng 127 MB."
+
+[id-id]
+name = "WireMock"
+auth = "__PUBLISHER__"
+descript = "WireMock adalah server mock API HTTP untuk pengujian dan pengembangan, dalam satu kontainer di NAS TerraMaster Anda. Dikemas dari image kontainer resmi wiremock/wiremock di Docker Hub (Apache-2.0). Definisi mock (mappings dan __files) disimpan di folder data aplikasi; tidak diperlukan basis data eksternal. Tidak ada autentikasi: siapa pun yang dapat menjangkaunya dapat membaca, membuat, mengubah, dan mereset definisi mock melalui API admin. Menggunakan HTTP biasa, jadi gunakan hanya di LAN tepercaya dan jangan pernah mengeksposnya ke internet. Stub yang dibuat melalui API admin hanya bertahan setelah restart jika disimpan (POST /__admin/mappings/save) atau sebagai berkas di mappings. Unduhan pertama sekitar 127 MB."
+
+[ar-sa]
+name = "WireMock"
+auth = "__PUBLISHER__"
+descript = "WireMock هو خادم محاكاة لواجهات HTTP API للاختبار والتطوير، في حاوية واحدة على جهاز TerraMaster NAS الخاص بك. مُعبأ من صورة الحاوية الرسمية wiremock/wiremock على Docker Hub (Apache-2.0). تُحفظ تعريفات المحاكاة (mappings و__files) في مجلد بيانات التطبيق؛ لا حاجة إلى قاعدة بيانات خارجية. لا توجد مصادقة: يمكن لأي شخص يصل إليه قراءة تعريفات المحاكاة وإنشاؤها وتغييرها وإعادة تعيينها عبر واجهة الإدارة. يستخدم HTTP غير مشفر، لذا استخدمه فقط على شبكة محلية موثوقة ولا تعرضه للإنترنت أبدًا. لا تبقى الـstubs المنشأة عبر واجهة الإدارة بعد إعادة التشغيل إلا إذا حُفظت (POST /__admin/mappings/save) أو كملفات في mappings. التنزيل الأول حوالي 127 ميغابايت."
+
+[he-il]
+name = "WireMock"
+auth = "__PUBLISHER__"
+descript = "WireMock הוא שרת דימוי של HTTP API לבדיקות ולפיתוח, בקונטיינר יחיד על ה-NAS של TerraMaster שברשותך. נארז מתמונת הקונטיינר הרשמית wiremock/wiremock ב-Docker Hub (Apache-2.0). הגדרות הדימוי (mappings ו-__files) נשמרות בתיקיית הנתונים של האפליקציה; אין צורך במסד נתונים חיצוני. אין אימות: כל מי שיכול להגיע אליו יכול לקרוא, ליצור, לשנות ולאפס הגדרות דימוי דרך API הניהול. הוא משתמש ב-HTTP רגיל, לכן השתמש בו רק ברשת LAN מהימנה ולעולם אל תחשוף אותו לאינטרנט. סטאבים שנוצרו דרך API הניהול נשמרים לאחר הפעלה מחדש רק אם נשמרו (POST /__admin/mappings/save) או כקבצים ב-mappings. הורדה ראשונה כ-127 MB."
