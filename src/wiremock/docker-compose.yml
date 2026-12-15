@@ -14,16 +14,21 @@ services:
     image: wiremock/wiremock:3.13.2
     container_name: __APP_ID__
     restart: unless-stopped
+    # V1 fix 2026-12-14: the image declares no User
+    # (single Java process, no entrypoint). Runs as
+    # 1000:1000; the TOS installer chowns the data
+    # folder to this user.
+    user: "1000:1000"
+    # The TOS data folder is WireMock's root
+    # directory: mappings/ holds stub definition
+    # JSON files loaded at startup and __files/
+    # holds response body files. An empty folder is
+    # safe: first start creates both directories
+    # (verified live). Stubs created through the
+    # admin API are in memory until saved with
+    # POST /__admin/mappings/save, which writes them
+    # into mappings/ (verified live).
     volumes:
-      # The TOS data folder is WireMock's root
-      # directory: mappings/ holds stub definition
-      # JSON files loaded at startup and __files/
-      # holds response body files. An empty folder is
-      # safe: first start creates both directories
-      # (verified live). Stubs created through the
-      # admin API are in memory until saved with
-      # POST /__admin/mappings/save, which writes them
-      # into mappings/ (verified live).
       - /Volume1/DockerAppData/__APP_ID__/data:/home/wiremock
     # Mock/admin HTTP port only (8080 inside the
     # container). The image also exposes 8443, but
